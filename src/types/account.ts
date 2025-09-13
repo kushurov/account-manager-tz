@@ -1,13 +1,16 @@
-export type Tag = {
+export type Tags = {
   text: string
 }
 
-export type AccountType = 'LDAP' | 'Локальная'
-
 export type Account = {
-  tags: Tag[]
-  type: AccountType
+  tags: Tags[]
+  type: 'LDAP' | 'Локальная'
   login: string
   password: string | null
-  isValid?: boolean
+  validation: {
+    tags: boolean
+    login: boolean
+    password: boolean
+  },
+  isValid: boolean
 }
