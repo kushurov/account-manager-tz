@@ -1,45 +1,51 @@
-# account-management
+# Тестовое задание для Vue Frontend Developer
 
-This template should help get you started developing with Vue 3 in Vite.
+## Функциональность
 
-## Recommended IDE Setup
+- Управление учетными записями (добавление, удаление, редактирование)
+- Поддержка двух типов учетных записей: LDAP и локальная
+- Валидация полей ввода
+- Возможность добавления меток (тегов) к учетным записям
+- Автоматическое сохранение данных в LocalStorage
 
-[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+## Технологический стек
 
-## Type Support for `.vue` Imports in TS
+- Vue 3 + TypeScript
+- Pinia для управления состоянием
+- Tailwind CSS для стилизации
+- Vite в качестве сборщика
+- Vitest для тестирования
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+## Установка и запуск
 
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
-
-## Project Setup
+1. Клонируйте репозиторий
+2. Установите зависимости:
 
 ```sh
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+3. Запустите приложение в режиме разработки:
 
 ```sh
 npm run dev
 ```
 
-### Type-Check, Compile and Minify for Production
+## Сборка для production
 
 ```sh
 npm run build
 ```
 
-### Run Unit Tests with [Vitest](https://vitest.dev/)
+## Тестирование
 
 ```sh
 npm run test:unit
 ```
 
-### Lint with [ESLint](https://eslint.org/)
+## Линтинг и форматирование
 
 ```sh
-npm run lint
+npm run lint     # Запуск ESLint
+npm run format   # Запуск Prettier
 ```
