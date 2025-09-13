@@ -13,6 +13,12 @@ export const useAccountsStore = defineStore('accounts', () => {
       type: 'Локальная',      // тип записи
       login: '',
       password: '',
+      validation: {
+        tags: true,
+        login: true,
+        password: true
+      },
+      isValid: true
     })
   }
 
