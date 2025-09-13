@@ -24,17 +24,13 @@ export const useAccountsStore = defineStore('accounts', () => {
     accounts.value[index] = account
   }
 
-  // ---------- Persist ----------
-  const persist = {
-    enabled: true,
-  }
-
   // ---------- Return ----------
   return {
     accounts,
     addAccount,
     deleteAccount,
-    updateAccount,
-    persist,
+    updateAccount
   }
+}, {
+  persist: true
 })
