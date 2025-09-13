@@ -1,11 +1,16 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import AccountsView from './views/AccountsView.vue';
+
+</script>
 
 <template>
-  <h1 class="text-3xl font-bold underline">You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <header class="bg-slate-600 text-white p-4 shadow-md">
+    <h1 class="text-3xl font-bold text-center">Менеджер учетных записей</h1>
+  </header>
+  <hr />
+  <main class="p-4 min-h-screen bg-gray-100">
+    <AccountsView />
+  </main>
 </template>
 
 <style scoped></style>
