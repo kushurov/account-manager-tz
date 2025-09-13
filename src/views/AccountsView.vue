@@ -21,13 +21,26 @@ const data: TableRow[] = [
   { tags: 'user', type: 'Локальная', login: 'user1', password: 'pass3' },
 ];
 
+// Функция для добавления новой учетной записи
+function addAccount() {
+  // Логика для добавления новой учетной записи
+  alert('Добавить новую учетную запись');
+}
+
+// Функция для удаления учетной записи по индексу
+function deleteAccount(index: number) {
+  alert(`Удалить учетную запись с индексом ${index}`);
+}
 </script>
 
 <template>
   <div class="max-w-5xl mx-auto p-6 space-y-4 bg-white shadow-md rounded-md ">
-    <div class="flex items-center gap-4 mb-4">
+
+    <div class="flex items-center gap-4">
       <h2 class="text-2xl font-bold">Учетные записи</h2>
-      <button class="px-2 bg-white border-2 rounded-full border-gray-200">+</button>
+      <button class="cursor-pointer" @click="addAccount">
+        <i class="bi bi-plus-circle text-gray-500 hover:text-gray-700 text-xl"></i>
+      </button>
     </div>
     <p class="px-2 py-1 bg-gray-100 text-gray-600 rounded-lg">
       Для указания несколькихх меток для одной пары логин/пароль, используйте разделитель ;
@@ -53,7 +66,9 @@ const data: TableRow[] = [
             <td class="px-4 py-2">{{ row.login }}</td>
             <td class="px-4 py-2">{{ row.password }}</td>
             <td class="px-4 py-2 text-right">
-              <button>X</button>
+              <button class="cursor-pointer" @click="deleteAccount(index)">
+                <i class="bi bi-trash3 text-gray-500 hover:text-gray-700"></i>
+              </button>
             </td>
           </tr>
 

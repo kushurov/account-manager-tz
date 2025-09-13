@@ -3,6 +3,7 @@ import { createPinia } from 'pinia'
 import App from './App.vue'
 
 import './assets/css/main.css'
+import 'bootstrap-icons/font/bootstrap-icons.css'
 
 const app = createApp(App)
 
